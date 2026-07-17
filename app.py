@@ -12,8 +12,7 @@ from langchain_groq import ChatGroq
 with st.sidebar:
     model_choice = st.selectbox(
         "Choose a model:",
-        ["llama-3.3-70b-versatile",
-        "llama-3.1-8b-instant"]
+        ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
     )
 
     st.title('LLM ChatApp')
@@ -195,7 +194,5 @@ Answer:"""
 if __name__ == "__main__":
     st.set_page_config(
         page_title="PDF Chat with Groq",
-        # page_icon="💬",
-        # layout="wide"
     )
     main()
