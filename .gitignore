@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Generated project files
+*.pkl
+*.pickle
+*.faiss
+faiss_index/
+vectorstore/
+
+# Private uploaded documents
+*.pdf
+uploads/
+temp/
